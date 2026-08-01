@@ -1,0 +1,16 @@
+Ticket,Category,Priority
+Internet is not working,Technical,High
+Unable to login to my account,Account,High
+Need refund for my purchase,Billing,Medium
+Password reset not working,Account,High
+Payment failed but money deducted,Billing,High
+How to change my profile picture,General,Low
+Application crashes while opening,Technical,High
+Need invoice copy,Billing,Low
+Unable to update account details,Account,Medium
+How to contact customer care,General,Low
+WiFi connection is very slow,Technical,Medium
+Request for subscription cancellation,Billing,Medium
+Forgot my username,Account,Low
+How to use the mobile app,General,Low
+Server is down,Technical,High
